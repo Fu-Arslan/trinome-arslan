@@ -1,4 +1,4 @@
-EQUIPE = "Furkan Arslan, Dylan Borckholz, Geoffrey Thiery"
+EQUIPE = "equipe dylan"
 
 if __name__ == "__main__":
     print(EQUIPE)
